@@ -782,6 +782,28 @@ button { font: inherit; color: inherit; }
 .notes-list svg { flex: none; color: var(--green); margin-top: 3px; }
 .notes-list b { color: var(--text); }
 
+[hidden] { display: none !important; }
+
+.release-notes-body { max-width: 82ch; margin-top: 24px; display: grid; gap: 10px; }
+.release-notes-body h3 { margin: 14px 0 0; font-size: 1.2rem; letter-spacing: -0.02em; }
+.release-notes-body h4 { margin: 12px 0 0; font-size: 15px; color: var(--text); }
+.release-notes-body p, .release-notes-body li {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.7;
+}
+.release-notes-body ul, .release-notes-body ol { margin: 0; padding-left: 22px; display: grid; gap: 6px; }
+.release-notes-body b { color: var(--text); }
+.release-notes-body a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+.release-notes-body code {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
 /* ---------- install steps ---------- */
 
 .steps { display: grid; gap: 22px; margin-top: 30px; }

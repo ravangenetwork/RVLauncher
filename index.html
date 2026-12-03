@@ -49,15 +49,15 @@
             <h1>Every world.<br /><em>One launcher<span class="dot">.</span></em></h1>
             <p class="lead">A clean, secure home for every Minecraft instance — each with its own version, loader, mods and memory. Discover Modrinth content, browse 900+ official versions, and make your skin follow you in-game.</p>
             <div class="hero-actions">
-              <a class="btn btn-primary btn-lg" href="https://github.com/ravangenetwork/RVLauncher-updates/releases/download/v1.0.8/RVlauncher-Setup.1.0.8.exe" rel="noopener">
+              <a class="btn btn-primary btn-lg" data-release-download href="https://github.com/ravangenetwork/RVLauncher-updates/releases/download/v1.0.8/RVlauncher-Setup.1.0.8.exe" rel="noopener">
                 <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 19h16" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 Download for Windows
               </a>
               <a class="btn btn-ghost btn-lg" href="gallery.html">See it in action</a>
             </div>
             <div class="hero-meta">
-              <span><i></i> v1.0.8</span>
-              <span><i></i> 122 MB installer</span>
+              <span><i></i> v<span data-release-version>1.0.8</span></span>
+              <span><i></i> <span data-release-size>122 MB</span> installer</span>
               <span><i></i> x64 · Windows 10/11</span>
             </div>
           </div>
@@ -283,15 +283,15 @@
           <div>
             <span class="eyebrow">Ready when you are</span>
             <h2>Install once. Keep every world in one place<span class="dot">.</span></h2>
-            <p>RVlauncher 1.0.8 for Windows 10 and 11. Your accounts, instances and settings stay on your PC — updates install quietly in the background.</p>
+            <p>RVlauncher <span data-release-version>1.0.8</span> for Windows 10 and 11. Your accounts, instances and settings stay on your PC — updates install quietly in the background.</p>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="https://github.com/ravangenetwork/RVLauncher-updates/releases/download/v1.0.8/RVlauncher-Setup.1.0.8.exe" rel="noopener">Download RVlauncher</a>
+              <a class="btn btn-primary" data-release-download href="https://github.com/ravangenetwork/RVLauncher-updates/releases/download/v1.0.8/RVlauncher-Setup.1.0.8.exe" rel="noopener">Download RVlauncher</a>
               <a class="btn btn-ghost" href="install.html">Install guide</a>
             </div>
             <div class="cta-badges">
-              <span class="chip green">v1.0.8</span>
+              <span class="chip green">v<span data-release-version>1.0.8</span></span>
               <span class="chip">Windows x64</span>
-              <span class="chip">122 MB</span>
+              <span class="chip" data-release-size>122 MB</span>
               <span class="chip">Microsoft or offline</span>
             </div>
           </div>
@@ -369,6 +369,7 @@
     </div>
   </dialog>
 
+  <script src="assets/js/release.js"></script>
   <script src="assets/js/main.js"></script>
 </body>
 </html>

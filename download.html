@@ -41,23 +41,23 @@
     <section class="page-hero">
       <div class="wrap">
         <span class="eyebrow">Download</span>
-        <h1>Current build: 1.0.8<span class="dot">.</span></h1>
+        <h1>Current build: <span data-release-version>1.0.8</span><span class="dot">.</span></h1>
         <p>Windows 10 and 11, 64-bit. The installer is published on the official RVLauncher releases repository.</p>
 
         <div class="download-card reveal">
           <div>
             <span class="eyebrow">Latest stable release</span>
-            <h2>RVlauncher 1.0.8</h2>
+            <h2>RVlauncher <span data-release-version>1.0.8</span></h2>
             <p>Background updates, tray support and in-game custom skins on modded versions.</p>
             <div class="dl-meta">
               <span>Windows 10/11 · x64</span>
-              <span>≈ 122 MB</span>
-              <span>Released 3 Dec 2026</span>
+              <span>≈ <span data-release-size>122 MB</span></span>
+              <span>Released <span data-release-date>3 Dec 2026</span></span>
               <span>.exe installer</span>
             </div>
           </div>
           <div class="dl-actions">
-            <a class="btn btn-primary btn-lg" href="https://github.com/ravangenetwork/RVLauncher-updates/releases/download/v1.0.8/RVlauncher-Setup.1.0.8.exe" rel="noopener">
+            <a class="btn btn-primary btn-lg" data-release-download href="https://github.com/ravangenetwork/RVLauncher-updates/releases/download/v1.0.8/RVlauncher-Setup.1.0.8.exe" rel="noopener">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 19h16" stroke-linecap="round" stroke-linejoin="round"/></svg>
               Download installer
             </a>
@@ -80,12 +80,14 @@
         <div class="section-head reveal">
           <div>
             <span class="eyebrow">Release notes</span>
-            <h2>What changed in 1.0.8<span class="dot">.</span></h2>
+            <h2>What changed in <span data-release-version>1.0.8</span><span class="dot">.</span></h2>
           </div>
-          <a class="btn btn-ghost btn-sm" href="https://github.com/ravangenetwork/RVLauncher-updates/releases/tag/v1.0.8" rel="noopener">Read on GitHub</a>
+          <a class="btn btn-ghost btn-sm" data-release-link href="https://github.com/ravangenetwork/RVLauncher-updates/releases/tag/v1.0.8" rel="noopener">Read on GitHub</a>
         </div>
 
-        <ul class="notes-list reveal">
+        <div class="release-notes-body reveal" data-release-notes hidden></div>
+
+        <ul class="notes-list reveal" data-release-notes-static data-release-baseline="1.0.8">
           <li>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 19h16" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <span><b>Background updates.</b> Updates download and install silently — no setup window. On launch, RVlauncher checks, installs and restarts itself when needed.</span>
@@ -126,7 +128,7 @@
             <ul>
               <li><span>Operating system</span><b>Windows 10 or 11, 64-bit</b></li>
               <li><span>Architecture</span><b>x64</b></li>
-              <li><span>Installer</span><b>≈ 122 MB</b></li>
+              <li><span>Installer</span><b>≈ <span data-release-size>122 MB</span></b></li>
               <li><span>Game storage</span><b>One folder per instance</b></li>
             </ul>
           </div>
@@ -185,7 +187,7 @@
           </details>
           <details>
             <summary>Do updates remove my instances?</summary>
-            <p>The 1.0.8 release installs in place. Your accounts, copies and settings are kept across the update.</p>
+            <p>The <span data-release-version>1.0.8</span> release installs in place. Your accounts, copies and settings are kept across the update.</p>
           </details>
           <details>
             <summary>Does it run on Linux or macOS?</summary>
@@ -264,6 +266,7 @@
     </div>
   </footer>
 
+  <script src="assets/js/release.js"></script>
   <script src="assets/js/main.js"></script>
 </body>
 </html>
