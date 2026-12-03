@@ -255,6 +255,8 @@ button { font: inherit; color: inherit; }
   white-space: nowrap;
 }
 .chip.green { color: #b9ffd4; border-color: rgba(69, 240, 138, 0.35); background: rgba(69, 240, 138, 0.09); }
+a.chip { text-decoration: none; }
+a.chip:hover { color: var(--text); border-color: rgba(69, 240, 138, 0.45); }
 
 .dot { color: var(--green); }
 

@@ -21,6 +21,23 @@ const MIME = {
   '.txt': 'text/plain; charset=utf-8'
 };
 
+function send404(res) {
+  const page = path.join(ROOT, '404.html');
+  fs.readFile(page, (err, data) => {
+    if (err) {
+      res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' }).end('<h1>404 Not Found</h1>');
+      return;
+    }
+    res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8', 'Content-Length': data.length }).end(data);
+  });
+}
+
+function sendFile(res, filePath, stat) {
+  const type = MIME[path.extname(filePath).toLowerCase()] || 'application/octet-stream';
+  res.writeHead(200, { 'Content-Type': type, 'Content-Length': stat.size });
+  fs.createReadStream(filePath).pipe(res);
+}
+
 http.createServer((req, res) => {
   let urlPath;
   try {
@@ -30,9 +47,15 @@ http.createServer((req, res) => {
     return;
   }
 
-  if (urlPath.endsWith('/')) urlPath += 'index.html';
+  // Keep URLs extensionless: /gallery.html -> /gallery, /index.html -> /
+  if (urlPath.endsWith('.html')) {
+    const clean = urlPath.slice(0, -'.html'.length);
+    const target = clean === '' || clean === '/index' ? '/' : clean;
+    res.writeHead(301, { Location: target + (new URL(req.url, 'http://localhost').search || '') }).end();
+    return;
+  }
 
-  const filePath = path.join(ROOT, path.normalize(urlPath));
+  let filePath = path.join(ROOT, path.normalize(urlPath.endsWith('/') ? urlPath + 'index.html' : urlPath));
 
   if (!filePath.startsWith(ROOT + path.sep)) {
     res.writeHead(403).end('Forbidden');
@@ -40,13 +63,19 @@ http.createServer((req, res) => {
   }
 
   fs.stat(filePath, (err, stat) => {
-    if (err || !stat.isFile()) {
-      res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' }).end('<h1>404 Not Found</h1>');
+    if (!err && stat.isFile()) {
+      sendFile(res, filePath, stat);
       return;
     }
-    const type = MIME[path.extname(filePath).toLowerCase()] || 'application/octet-stream';
-    res.writeHead(200, { 'Content-Type': type, 'Content-Length': stat.size });
-    fs.createReadStream(filePath).pipe(res);
+    if (!path.extname(urlPath)) {
+      const htmlPath = filePath + '.html';
+      fs.stat(htmlPath, (err2, stat2) => {
+        if (!err2 && stat2.isFile()) sendFile(res, htmlPath, stat2);
+        else send404(res);
+      });
+      return;
+    }
+    send404(res);
   });
 }).listen(PORT, '127.0.0.1', () => {
   console.log(`RVlauncher site running at http://127.0.0.1:${PORT}`);

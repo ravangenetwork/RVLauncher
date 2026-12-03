@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Page not found — RVlauncher</title>
+  <meta name="description" content="This page does not exist. Head back to RVlauncher home, features, gallery or the download page." />
+  <meta name="theme-color" content="#060a08" />
+  <script>
+    (function () {
+      var parts = location.pathname.split('/').filter(Boolean);
+      var base = parts.length && parts[0] === 'RVLauncher' ? '/RVLauncher/' : '/';
+      var el = document.createElement('base');
+      el.href = base;
+      document.head.appendChild(el);
+    })();
+  </script>
+  <link rel="icon" type="image/png" href="public/images/brand/logo.png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="RVlauncher home">
+        <img src="public/images/brand/logo.png" alt="" width="34" height="34" />
+        <span>RVLAUNCHER<b class="dot">.</b></span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="./">Home</a></li>
+          <li><a href="features">Features</a></li>
+          <li><a href="gallery">Gallery</a></li>
+          <li><a href="download">Download</a></li>
+          <li><a href="install">Install guide</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm" href="download">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 19h16" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow">Error 404</span>
+        <h1>This page doesn’t exist<span class="dot">.</span></h1>
+        <p>The address you followed may be mistyped, renamed or no longer available. Nothing is broken on your side — pick a page below and carry on.</p>
+
+        <div class="hero-actions" style="margin-top:22px">
+          <a class="btn btn-primary" href="./">Back to home</a>
+          <a class="btn btn-ghost" href="download">Download RVlauncher</a>
+        </div>
+
+        <div class="cta-badges" style="margin-top:26px">
+          <a class="chip" href="features">Features</a>
+          <a class="chip" href="gallery">Gallery</a>
+          <a class="chip" href="install">Install guide</a>
+          <a class="chip" href="legal">Copyright &amp; trademarks</a>
+          <a class="chip" href="privacy">Privacy policy</a>
+          <a class="chip" href="terms">Terms of use</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="./">
+            <img src="public/images/brand/logo.png" alt="" width="34" height="34" />
+            <span>RVLAUNCHER<b class="dot">.</b></span>
+          </a>
+          <p>A focused Minecraft: Java Edition launcher for Windows. Built around instances, real version data and your own library.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="features">Features</a></li>
+            <li><a href="gallery">Gallery</a></li>
+            <li><a href="download">Download</a></li>
+            <li><a href="install">Install guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="https://github.com/ravangenetwork/RVLauncher-updates/releases" rel="noopener">All releases</a></li>
+            <li><a href="https://github.com/ravangenetwork/RVLauncher-updates" rel="noopener">GitHub repository</a></li>
+            <li><a href="https://modrinth.com" rel="noopener">Modrinth</a></li>
+            <li><a href="legal">Copyright &amp; trademarks</a></li>
+            <li><a href="privacy">Privacy policy</a></li>
+            <li><a href="terms">Terms of use</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:ravangenetwork@gmail.com">ravangenetwork@gmail.com</a></li>
+            <li><a href="https://www.youtube.com/channel/UCzZHAo9Wj902BxdsyMiEcWQ" rel="noopener">YouTube channel</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> RVlauncher. All rights reserved. Independent project — not affiliated with Mojang Studios or Microsoft. Minecraft is a trademark of Mojang Studios.</p>
+        <p>Screenshots captured from the real RVlauncher application on Windows.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
