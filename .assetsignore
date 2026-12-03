@@ -1,0 +1,5 @@
+.git
+.assetsignore
+wrangler.jsonc
+server.js
+package.json
