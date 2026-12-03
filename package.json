@@ -1,0 +1,9 @@
+{
+  "name": "rvlauncher-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official RVlauncher website",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
